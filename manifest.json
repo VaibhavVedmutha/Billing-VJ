@@ -1,0 +1,22 @@
+{
+  "name": "Slip Maker - Tablet Billing",
+  "short_name": "Slip Maker",
+  "description": "Offline tablet billing slip maker with quick item codes, custom sizes, Tally-style external keyboard shortcuts, inline suggestions, and paginated printing.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F2F4F7",
+  "theme_color": "#1D5BFF",
+  "icons": [
+    {
+      "src": "pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
